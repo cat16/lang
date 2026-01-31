@@ -1,0 +1,6 @@
+import util;
+
+util.println("hello!");
+let x = 39;
+util.exit(x);
+
